@@ -1,0 +1,23 @@
+# data and caches (CERT is downloaded by the notebooks; never commit it)
+data/
+work/
+tmp/
+cache/
+*.pkl
+*.npy
+*.pt
+*.bin
+c6_semantic_features_*.csv.gz
+LOSO_hybrid_test_predictions.csv.gz
+# outputs
+figures/out/
+*.log
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+# OS
+.DS_Store
+Thumbs.db
