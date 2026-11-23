@@ -1,0 +1,2 @@
+## 4. Behaviour layer: user-day features and official ground truth
+Chunked readers turn the raw logs into a **user-day** table: logon, USB device, file, email and web counts, after-hours activity, external recipients, other-PC logons and URL categories. Labels come **only** from the CERT answer key (`insiders.csv` plus the per-insider event files). LDAP role changes are recorded. The table is cached after the first run.

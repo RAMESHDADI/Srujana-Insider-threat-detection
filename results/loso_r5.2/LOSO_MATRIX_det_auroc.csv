@@ -1,0 +1,13 @@
+method,1,2,3,4,macro
+SemDrift-HEW hybrid (FINAL MODEL),0.963,0.556,0.972,0.897,0.847
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),0.97,0.815,0.99,0.924,0.925
+"SemDrift-HEW Transformer (final, lean)",0.944,0.495,0.933,0.827,0.8
+Hybrid: FINAL without text + GBDT,0.969,0.491,0.981,0.891,0.833
+FINAL Transformer without text,0.96,0.431,0.957,0.804,0.788
+Hybrid: PS-PEW-SemOT (full) + GBDT,0.973,0.53,0.961,0.871,0.834
+"PS-PEW-SemOT (proposed, full)",0.97,0.496,0.924,0.776,0.792
+Isolation Forest (behaviour + semantic drift),0.87,0.876,0.98,0.835,0.891
+Baseline: GBDT (all proposed features),0.868,0.326,0.918,0.52,0.658
+Baseline: GBDT (raw + semantic drift),0.897,0.407,0.964,0.552,0.705
+Baseline: GBDT (raw behaviour),0.919,0.316,0.982,0.731,0.737
+Baseline: IsolationForest (behaviour),0.85,0.846,0.978,0.753,0.857

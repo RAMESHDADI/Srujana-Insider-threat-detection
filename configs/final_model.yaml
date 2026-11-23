@@ -1,0 +1,73 @@
+# SemDrift-HEW final model (frozen after r4.2 development, applied unchanged to r5.2).
+# Names follow pipeline/main/01_config.py; the paper's section and equation numbers are in comments.
+
+data:
+  labels: official CERT answer key            # Sec. 3.1, Eq. (1)
+  window_weeks: 8                             # T
+  horizon_weeks: 4                            # H
+  work_hours: "08:00-18:00 weekdays"
+
+behaviour_stream:                             # Sec. 3.2, Eqs. (2)-(4)
+  scaling: log1p(counts); hours / 24
+  peer_deviation: same-week median / (1.4826 * MAD + 0.1), all users, clip [-10, 10]
+  self_deviation: previous 4 weeks, (r - mean) / (std + 0.1), clip [-10, 10]
+
+documents:                                    # Sec. 3.3, Eqs. (5)-(6)
+  max_docs_per_user_day: {email: 30, file: 30, http: 15}
+  http: first visit of a domain by the user only
+  encoder: sentence-transformers/all-MiniLM-L6-v2   # frozen, no fine-tuning
+  max_tokens: 128
+  pooling: attention-masked mean + L2 normalisation
+  pca_dim: 64                                 # fitted on documents of the first 90 days only
+  calibration_days: 90
+
+semdrift:                                     # Sec. 3.4, Eqs. (7)-(12)
+  docs_per_week_cloud: 32
+  reference_cloud_docs: 64                    # self (last 4 weeks) and peer (same week)
+  sinkhorn_epsilon: 0.05
+  sinkhorn_iterations: 60
+  divergence: debiased Sinkhorn, truncated at 0
+  prototypes: 32                              # mini-batch k-means on calibration docs
+  knn_bank_docs: 256
+  statistics_per_source: [ot_self, ot_peer, js_self, js_peer, knn_novelty, entropy, log_count, text_flag]
+  peer_groups: OCEAN Gaussian-mixture clusters (BIC)   # reference groups for ot_peer / js_peer only
+  scaling: label-free z-score, clip [-10, 10]
+
+transformer:                                  # Sec. 3.5, Eqs. (13)-(17)
+  d_model: 64
+  layers: 2                                   # pre-norm, per stream
+  heads: 4
+  ffn: 128
+  dropout: 0.2
+  cross_attention: bidirectional, residual
+  gate: element-wise sigmoid
+  pooling: masked attention pooling
+  loss: focal (gamma 2, alpha 0.75), detection + masked prediction
+  optimiser: AdamW (lr 1e-3, weight decay 1e-4)
+  batch: 256
+  grad_clip: 1.0
+  input_noise_sigma: 0.05
+  samples_per_epoch: 30000                    # ~15% windows with a positive target
+  max_epochs: 40
+  early_stopping_patience: 6                  # mean validation AUC-PR of the two heads
+  personality_conditioning: none              # FiLM and trait features removed in the final model
+
+gbdt:                                         # Sec. 3.6
+  model: sklearn HistGradientBoostingClassifier
+  max_iter: 300
+  learning_rate: 0.05
+  class_weight: balanced
+  window_summary: [last, mean, max]
+  candidate_feature_sets: [raw, raw+peer+semdrift, all]   # best chosen on validation users
+
+fusion_and_alerting:                          # Sec. 3.6, Eqs. (18)-(19)
+  fusion: mean of validation ranks (Transformer, GBDT)
+  alert_score: max(detection, prediction)
+  threshold: 99th percentile of benign validation users' window scores (1% FPR)
+
+protocol:                                     # Sec. 4
+  split: by user, stratified (insider vs benign)
+  folds: 5
+  seeds: {r4.2: [0, 1, 2, 3, 4], r5.2: [0, 1, 2, 3, 4], r6.2: [0, 1, 2], loso_r5.2: [0, 1, 2]}
+  validation_users: 15% of each training split
+  statistics: two-sided Wilcoxon signed-rank over paired runs; 95% bootstrap CIs

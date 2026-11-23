@@ -1,0 +1,10 @@
+method,det_auroc,det_auprc,pred_auprc,det_recall_at_1pct_fpr,user_detection_rate,mean_lead_days
+SemDrift-HEW hybrid (FINAL MODEL),0.7333 ± 0.1876,0.0006 ± 0.001,0.0011 ± 0.0015,0.1083 ± 0.261,0.1333 ± 0.3519,10.5 ± 24.7487
+PS-PEW-SemOT + GBDT hybrid (proposed-H),0.556 ± 0.3207,0.0007 ± 0.0015,0.0002 ± 0.0002,0.05 ± 0.1732,0.1333 ± 0.3519,17.5 ± 4.9497
+HYBRID | abl C1: global peers,0.4065 ± 0.3217,0.0007 ± 0.0016,0.0004 ± 0.0007,0.0667 ± 0.2309,0.0667 ± 0.2582,28.0 ± nan
+HYBRID | abl C1: role peers,0.5282 ± 0.3675,0.0007 ± 0.0018,0.0002 ± 0.0002,0.0667 ± 0.2309,0.0667 ± 0.2582,28.0 ± nan
+HYBRID | abl C5: frozen encoder (no PCDA),0.4327 ± 0.3074,0.0002 ± 0.0004,0.0003 ± 0.0007,0.0 ± 0.0,0.0 ± 0.0,nan ± nan
+HYBRID | abl C6: no text at all,0.7846 ± 0.1789,0.0004 ± 0.0007,0.0002 ± 0.0001,0.0167 ± 0.0577,0.0667 ± 0.2582,28.0 ± nan
+HYBRID | abl C6a: no sparse EVT novelty,0.4778 ± 0.3299,0.0002 ± 0.0003,0.0007 ± 0.0017,0.0 ± 0.0,0.0 ± 0.0,nan ± nan
+HYBRID | abl C6b: no dense OT drift,0.4398 ± 0.3084,0.0002 ± 0.0003,0.0004 ± 0.0006,0.0 ± 0.0,0.0 ± 0.0,nan ± nan
+HYBRID | abl C7: no personality input,0.7038 ± 0.3304,0.0022 ± 0.0042,0.0003 ± 0.0003,0.1083 ± 0.261,0.1333 ± 0.3519,7.0 ± 19.799

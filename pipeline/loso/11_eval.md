@@ -1,0 +1,2 @@
+## 11. Evaluation metrics and baselines
+Alert threshold = 1 % FPR on benign **validation users**. Metrics: AUC-ROC/AUC-PR (detection and prediction), recall at 1 % FPR, user-level detection rate, user-level false-alarm rate, mean lead time (positive = before onset). Baselines: Isolation Forest, gradient boosting on raw behaviour, and gradient boosting on **all proposed features** (a strong, honest comparator).

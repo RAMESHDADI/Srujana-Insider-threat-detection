@@ -1,0 +1,89 @@
+reference,compared_with,metric,reference_mean,other_mean,delta,wins,n,wilcoxon_p
+SemDrift-HEW hybrid (FINAL MODEL),Open-set hybrid: FINAL + Isolation Forest (pre-specified),det_auprc,0.2215990004961755,0.15299696398156476,0.06860203651461075,36,60,0.009359227366021228
+SemDrift-HEW hybrid (FINAL MODEL),Open-set hybrid: FINAL + Isolation Forest (pre-specified),det_auroc,0.8470738043016705,0.9248887409876687,-0.07781493668599826,11,60,4.1488861053118926e-08
+SemDrift-HEW hybrid (FINAL MODEL),Open-set hybrid: FINAL + Isolation Forest (pre-specified),det_recall_at_1pct_fpr,0.3910292499621243,0.2998930663904847,0.0911361835716396,28,60,0.05484484334110332
+SemDrift-HEW hybrid (FINAL MODEL),Open-set hybrid: FINAL + Isolation Forest (pre-specified),user_detection_rate,0.5147892720306514,0.3675862068965517,0.1472030651340997,26,60,0.01285231811095872
+SemDrift-HEW hybrid (FINAL MODEL),"SemDrift-HEW Transformer (final, lean)",det_auprc,0.2215990004961755,0.06182194532990478,0.15977705516627072,52,60,2.3225357931142554e-10
+SemDrift-HEW hybrid (FINAL MODEL),"SemDrift-HEW Transformer (final, lean)",det_auroc,0.8470738043016705,0.7997428748470756,0.04733092945459483,39,60,0.0019402114831960956
+SemDrift-HEW hybrid (FINAL MODEL),"SemDrift-HEW Transformer (final, lean)",det_recall_at_1pct_fpr,0.3910292499621243,0.21026806049181265,0.18076118947031164,46,60,4.2412159044346334e-09
+SemDrift-HEW hybrid (FINAL MODEL),"SemDrift-HEW Transformer (final, lean)",user_detection_rate,0.5147892720306514,0.31783524904214566,0.19695402298850573,45,60,5.905518877657478e-09
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: FINAL without text + GBDT,det_auprc,0.2215990004961755,0.1418760553908544,0.0797229451053211,37,60,0.0068984254087304
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: FINAL without text + GBDT,det_auroc,0.8470738043016705,0.8329145086234853,0.01415929567818519,25,60,0.3931349390093536
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: FINAL without text + GBDT,det_recall_at_1pct_fpr,0.3910292499621243,0.36494788057610783,0.026081369386016462,21,60,0.5358478816762055
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: FINAL without text + GBDT,user_detection_rate,0.5147892720306514,0.473352490421456,0.041436781609195394,23,60,0.09962391238906108
+SemDrift-HEW hybrid (FINAL MODEL),FINAL Transformer without text,det_auprc,0.2215990004961755,0.039363953589462534,0.18223504690671297,53,60,3.915424684854373e-10
+SemDrift-HEW hybrid (FINAL MODEL),FINAL Transformer without text,det_auroc,0.8470738043016705,0.7881954075584627,0.05887839674320772,43,60,0.001053208740275171
+SemDrift-HEW hybrid (FINAL MODEL),FINAL Transformer without text,det_recall_at_1pct_fpr,0.3910292499621243,0.1410596498548306,0.2499696001072937,46,60,1.472017698423418e-08
+SemDrift-HEW hybrid (FINAL MODEL),FINAL Transformer without text,user_detection_rate,0.5147892720306514,0.2853831417624521,0.22940613026819928,41,60,5.657455845394902e-07
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: PS-PEW-SemOT (full) + GBDT,det_auprc,0.2215990004961755,0.25392329230340344,-0.03232429180722793,30,60,0.2330340253971983
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: PS-PEW-SemOT (full) + GBDT,det_auroc,0.8470738043016705,0.8338323943843171,0.013241409917353342,27,60,0.6322913891498105
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: PS-PEW-SemOT (full) + GBDT,det_recall_at_1pct_fpr,0.3910292499621243,0.423235104921852,-0.03220585495972772,22,60,0.18251711059605125
+SemDrift-HEW hybrid (FINAL MODEL),Hybrid: PS-PEW-SemOT (full) + GBDT,user_detection_rate,0.5147892720306514,0.5250766283524905,-0.01028735632183908,20,60,0.6767780072945015
+SemDrift-HEW hybrid (FINAL MODEL),"PS-PEW-SemOT (proposed, full)",det_auprc,0.2215990004961755,0.12004806583738006,0.10155093465879544,44,60,0.0011386098516071575
+SemDrift-HEW hybrid (FINAL MODEL),"PS-PEW-SemOT (proposed, full)",det_auroc,0.8470738043016705,0.791648266110947,0.05542553819072349,38,60,0.0019889774924276207
+SemDrift-HEW hybrid (FINAL MODEL),"PS-PEW-SemOT (proposed, full)",det_recall_at_1pct_fpr,0.3910292499621243,0.2869758564250819,0.1040533935370424,40,60,0.000438855349968037
+SemDrift-HEW hybrid (FINAL MODEL),"PS-PEW-SemOT (proposed, full)",user_detection_rate,0.5147892720306514,0.3420498084291188,0.17273946360153258,41,60,4.858523668091579e-06
+SemDrift-HEW hybrid (FINAL MODEL),Isolation Forest (behaviour + semantic drift),det_auprc,0.2215990004961755,0.020031761496869114,0.2015672389993064,46,60,1.0654566471074263e-08
+SemDrift-HEW hybrid (FINAL MODEL),Isolation Forest (behaviour + semantic drift),det_auroc,0.8470738043016705,0.8905141251084653,-0.04344032080679483,38,60,0.6166604026909046
+SemDrift-HEW hybrid (FINAL MODEL),Isolation Forest (behaviour + semantic drift),det_recall_at_1pct_fpr,0.3910292499621243,0.061257410594759996,0.3297718393673643,46,60,1.7976707290762818e-08
+SemDrift-HEW hybrid (FINAL MODEL),Isolation Forest (behaviour + semantic drift),user_detection_rate,0.5147892720306514,0.06833333333333333,0.44645593869731803,48,60,1.0125297859660578e-09
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (all proposed features),det_auprc,0.2215990004961755,0.21481636691554082,0.006782633580634689,33,60,0.3770243171062413
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (all proposed features),det_auroc,0.8470738043016705,0.6577807022811051,0.18929310202056537,53,60,1.0424652717203269e-09
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (all proposed features),det_recall_at_1pct_fpr,0.3910292499621243,0.3514778719081645,0.03955137805395981,28,60,0.016468219215145186
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (all proposed features),user_detection_rate,0.5147892720306514,0.4634674329501916,0.051321839080459786,27,60,0.01800778743419052
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw + semantic drift),det_auprc,0.2215990004961755,0.2435467946341763,-0.021947794138000798,30,60,0.9004069764006799
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw + semantic drift),det_auroc,0.8470738043016705,0.704946561584127,0.1421272427175434,43,60,8.763371745769135e-07
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw + semantic drift),det_recall_at_1pct_fpr,0.3910292499621243,0.33709026582520557,0.05393898413691872,33,60,0.004034370163651667
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw + semantic drift),user_detection_rate,0.5147892720306514,0.49488505747126443,0.019904214559386957,27,60,0.28428899820235787
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw behaviour),det_auprc,0.2215990004961755,0.17974213607331518,0.041856864422860324,30,60,0.4096557792251261
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw behaviour),det_auroc,0.8470738043016705,0.7371704299423515,0.10990337435931896,41,60,9.349953985077153e-06
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw behaviour),det_recall_at_1pct_fpr,0.3910292499621243,0.21381783162333937,0.17721141833878493,29,60,0.01582674189011366
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: GBDT (raw behaviour),user_detection_rate,0.5147892720306514,0.32613026819923374,0.18865900383141765,29,60,0.005333721993675101
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: IsolationForest (behaviour),det_auprc,0.2215990004961755,0.015288557675231632,0.20631044282094388,50,60,2.368757449511698e-09
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: IsolationForest (behaviour),det_auroc,0.8470738043016705,0.8567544128112896,-0.00968060850961916,40,60,0.21076213695821444
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: IsolationForest (behaviour),det_recall_at_1pct_fpr,0.3910292499621243,0.053469387755102044,0.3375598622070223,43,60,3.4824646506615464e-08
+SemDrift-HEW hybrid (FINAL MODEL),Baseline: IsolationForest (behaviour),user_detection_rate,0.5147892720306514,0.060555555555555564,0.4542337164750958,46,60,1.8477384352399629e-09
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),SemDrift-HEW hybrid (FINAL MODEL),det_auprc,0.15299696398156476,0.2215990004961755,-0.06860203651461075,24,60,0.009359227366021228
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),SemDrift-HEW hybrid (FINAL MODEL),det_auroc,0.9248887409876687,0.8470738043016705,0.07781493668599826,49,60,4.1488861053118926e-08
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),SemDrift-HEW hybrid (FINAL MODEL),det_recall_at_1pct_fpr,0.2998930663904847,0.3910292499621243,-0.0911361835716396,27,60,0.05484484334110332
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),SemDrift-HEW hybrid (FINAL MODEL),user_detection_rate,0.3675862068965517,0.5147892720306514,-0.1472030651340997,27,60,0.01285231811095872
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"SemDrift-HEW Transformer (final, lean)",det_auprc,0.15299696398156476,0.06182194532990478,0.09117501865165997,48,60,0.00014552326117276592
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"SemDrift-HEW Transformer (final, lean)",det_auroc,0.9248887409876687,0.7997428748470756,0.1251458661405931,54,60,2.2141376721762468e-10
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"SemDrift-HEW Transformer (final, lean)",det_recall_at_1pct_fpr,0.2998930663904847,0.21026806049181265,0.08962500589867203,39,60,0.011806512599040276
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"SemDrift-HEW Transformer (final, lean)",user_detection_rate,0.3675862068965517,0.31783524904214566,0.04975095785440603,41,60,0.1311870673780355
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: FINAL without text + GBDT,det_auprc,0.15299696398156476,0.1418760553908544,0.011120908590710354,37,60,0.606334867988235
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: FINAL without text + GBDT,det_auroc,0.9248887409876687,0.8329145086234853,0.09197423236418345,41,60,5.1930863596152556e-06
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: FINAL without text + GBDT,det_recall_at_1pct_fpr,0.2998930663904847,0.36494788057610783,-0.06505481418562314,36,60,0.8090762988756715
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: FINAL without text + GBDT,user_detection_rate,0.3675862068965517,0.473352490421456,-0.1057662835249043,32,60,0.37731505177644464
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),FINAL Transformer without text,det_auprc,0.15299696398156476,0.039363953589462534,0.11363301039210222,42,60,0.0005256854322375171
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),FINAL Transformer without text,det_auroc,0.9248887409876687,0.7881954075584627,0.13669333342920598,53,60,1.4373720306251741e-09
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),FINAL Transformer without text,det_recall_at_1pct_fpr,0.2998930663904847,0.1410596498548306,0.15883341653565408,40,60,0.002632428237806247
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),FINAL Transformer without text,user_detection_rate,0.3675862068965517,0.2853831417624521,0.08220306513409958,37,60,0.04476183419119602
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: PS-PEW-SemOT (full) + GBDT,det_auprc,0.15299696398156476,0.25392329230340344,-0.10092632832183868,23,60,0.005640790618035988
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: PS-PEW-SemOT (full) + GBDT,det_auroc,0.9248887409876687,0.8338323943843171,0.0910563466033516,42,60,5.378103296945853e-06
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: PS-PEW-SemOT (full) + GBDT,det_recall_at_1pct_fpr,0.2998930663904847,0.423235104921852,-0.12334203853136733,31,60,0.14913750127541767
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Hybrid: PS-PEW-SemOT (full) + GBDT,user_detection_rate,0.3675862068965517,0.5250766283524905,-0.15749042145593878,29,60,0.058413893721821084
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"PS-PEW-SemOT (proposed, full)",det_auprc,0.15299696398156476,0.12004806583738006,0.032948898144184696,41,60,0.23885382738964556
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"PS-PEW-SemOT (proposed, full)",det_auroc,0.9248887409876687,0.791648266110947,0.13324047487672175,50,60,2.264188572625386e-09
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"PS-PEW-SemOT (proposed, full)",det_recall_at_1pct_fpr,0.2998930663904847,0.2869758564250819,0.012917209965402798,40,60,0.14019169111780694
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),"PS-PEW-SemOT (proposed, full)",user_detection_rate,0.3675862068965517,0.3420498084291188,0.025536398467432886,39,60,0.2006866950870344
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Isolation Forest (behaviour + semantic drift),det_auprc,0.15299696398156476,0.020031761496869114,0.13296520248469565,51,60,2.368757449511698e-09
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Isolation Forest (behaviour + semantic drift),det_auroc,0.9248887409876687,0.8905141251084653,0.03437461587920343,47,60,0.00020111681110313547
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Isolation Forest (behaviour + semantic drift),det_recall_at_1pct_fpr,0.2998930663904847,0.061257410594759996,0.23863565579572468,53,60,7.071527928180576e-10
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Isolation Forest (behaviour + semantic drift),user_detection_rate,0.3675862068965517,0.06833333333333333,0.2992528735632184,56,60,7.408595004648384e-11
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (all proposed features),det_auprc,0.15299696398156476,0.21481636691554082,-0.06181940293397606,31,60,0.16862983797313624
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (all proposed features),det_auroc,0.9248887409876687,0.6577807022811051,0.26710803870656363,58,60,2.0976628064088716e-11
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (all proposed features),det_recall_at_1pct_fpr,0.2998930663904847,0.3514778719081645,-0.0515848055176798,30,60,0.5114019508300269
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (all proposed features),user_detection_rate,0.3675862068965517,0.4634674329501916,-0.09588122605363991,30,60,0.3125669717417219
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw + semantic drift),det_auprc,0.15299696398156476,0.2435467946341763,-0.09054983065261155,26,60,0.005035237961382342
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw + semantic drift),det_auroc,0.9248887409876687,0.704946561584127,0.21994217940354166,51,60,2.8361091287424085e-09
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw + semantic drift),det_recall_at_1pct_fpr,0.2998930663904847,0.33709026582520557,-0.037197199434720885,28,60,0.2546441957382637
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw + semantic drift),user_detection_rate,0.3675862068965517,0.49488505747126443,-0.12729885057471274,20,60,0.00950897856491402
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw behaviour),det_auprc,0.15299696398156476,0.17974213607331518,-0.026745172091750424,24,60,0.03217526217705323
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw behaviour),det_auroc,0.9248887409876687,0.7371704299423515,0.18771831104531722,46,60,3.3668796201260914e-08
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw behaviour),det_recall_at_1pct_fpr,0.2998930663904847,0.21381783162333937,0.08607523476714532,37,60,0.06661208124778716
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: GBDT (raw behaviour),user_detection_rate,0.3675862068965517,0.32613026819923374,0.04145593869731795,32,60,0.3484028461418901
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: IsolationForest (behaviour),det_auprc,0.15299696398156476,0.015288557675231632,0.13770840630633313,54,60,1.3688636356646112e-10
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: IsolationForest (behaviour),det_auroc,0.9248887409876687,0.8567544128112896,0.0681343281763791,51,60,4.5901325570271424e-07
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: IsolationForest (behaviour),det_recall_at_1pct_fpr,0.2998930663904847,0.053469387755102044,0.24642367863538264,50,60,1.2280837799994481e-09
+Open-set hybrid: FINAL + Isolation Forest (pre-specified),Baseline: IsolationForest (behaviour),user_detection_rate,0.3675862068965517,0.060555555555555564,0.3070306513409961,56,60,7.19351849022935e-11

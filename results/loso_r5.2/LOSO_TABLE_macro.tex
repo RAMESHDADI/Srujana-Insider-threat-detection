@@ -1,0 +1,19 @@
+\begin{tabular}{llllll}
+\toprule
+ & det_auroc & det_auprc & det_recall_at_1pct_fpr & user_detection_rate & mean_lead_days \\
+method &  &  &  &  &  \\
+\midrule
+SemDrift-HEW hybrid (FINAL MODEL) & 0.847 ± 0.197 & 0.222 ± 0.232 & 0.391 ± 0.392 & 0.515 ± 0.401 & 2.143 ± 19.755 \\
+Open-set hybrid: FINAL + Isolation Forest (pre-specified) & 0.925 ± 0.078 & 0.153 ± 0.206 & 0.3 ± 0.44 & 0.368 ± 0.413 & -2.209 ± 7.093 \\
+SemDrift-HEW Transformer (final, lean) & 0.8 ± 0.21 & 0.062 ± 0.044 & 0.21 ± 0.245 & 0.318 ± 0.322 & 2.622 ± 23.628 \\
+Hybrid: FINAL without text + GBDT & 0.833 ± 0.231 & 0.142 ± 0.114 & 0.365 ± 0.377 & 0.473 ± 0.406 & 9.048 ± 9.133 \\
+FINAL Transformer without text & 0.788 ± 0.249 & 0.039 ± 0.041 & 0.141 ± 0.147 & 0.285 ± 0.311 & 7.858 ± 13.295 \\
+Hybrid: PS-PEW-SemOT (full) + GBDT & 0.834 ± 0.207 & 0.254 ± 0.24 & 0.423 ± 0.407 & 0.525 ± 0.407 & 2.257 ± 16.245 \\
+PS-PEW-SemOT (proposed, full) & 0.792 ± 0.214 & 0.12 ± 0.117 & 0.287 ± 0.327 & 0.342 ± 0.362 & 12.287 ± 4.387 \\
+Isolation Forest (behaviour + semantic drift) & 0.891 ± 0.063 & 0.02 ± 0.012 & 0.061 ± 0.099 & 0.068 ± 0.097 & 12.496 ± 10.845 \\
+Baseline: GBDT (all proposed features) & 0.658 ± 0.283 & 0.215 ± 0.267 & 0.351 ± 0.407 & 0.463 ± 0.422 & -0.248 ± 18.568 \\
+Baseline: GBDT (raw + semantic drift) & 0.705 ± 0.268 & 0.244 ± 0.308 & 0.337 ± 0.42 & 0.495 ± 0.442 & 5.263 ± 15.322 \\
+Baseline: GBDT (raw behaviour) & 0.737 ± 0.3 & 0.18 ± 0.16 & 0.214 ± 0.212 & 0.326 ± 0.22 & -3.883 ± 13.949 \\
+Baseline: IsolationForest (behaviour) & 0.857 ± 0.093 & 0.015 ± 0.009 & 0.053 ± 0.082 & 0.061 ± 0.082 & 21.739 ± 1.155 \\
+\bottomrule
+\end{tabular}

@@ -4,21 +4,23 @@ title: "SemDrift-HEW: Semantic-Drift-Aware Hybrid Early Warning for Insider Thre
 version: 1.0.0
 date-released: 2026-11-23
 license: MIT
-repository-code: "https://github.com/<user>/semdrift-hew"
+repository-code: "https://github.com/RAMESHDADI/Srujana-Insider-threat-detection"
 authors:
-  - family-names: "<Family name>"
-    given-names: "<Given name>"
-    affiliation: "<Department, University>"
-  - family-names: "<Co-author family name>"
-    given-names: "<Co-author given name>"
-    affiliation: "<Department, University>"
+  - family-names: "Kodumuri"
+    given-names: "Srujana"
+    affiliation: "School of Computer Science and Artificial Intelligence, SR University, Warangal, India"
+    email: "2403C50229@sru.edu.in"
+  - family-names: "Dadi"
+    given-names: "Ramesh"
+    affiliation: "School of Computer Science and Artificial Intelligence, SR University, Warangal, India"
+    email: "dadiramesh44@gmail.com"
 preferred-citation:
   type: article
   title: "SemDrift-HEW: Semantic-Drift-Aware Hybrid Early Warning for Insider Threats with Leakage-Free Evaluation"
   authors:
-    - family-names: "<Family name>"
-      given-names: "<Given name>"
-    - family-names: "<Co-author family name>"
-      given-names: "<Co-author given name>"
-  journal: "<Journal name, after acceptance>"
+    - family-names: "Kodumuri"
+      given-names: "Srujana"
+    - family-names: "Dadi"
+      given-names: "Ramesh"
+  journal: "Computers & Security (under review)"
   year: 2026

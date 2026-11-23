@@ -1,0 +1,9 @@
+model,scenario,n_insiders,det_auprc,det_auroc,user_detection_rate
+"SemDrift-HEW Transformer (final, lean)",1,29.0,0.3695,0.9973,1.0
+"SemDrift-HEW Transformer (final, lean)",2,30.0,0.3871,0.9087,0.8333
+"SemDrift-HEW Transformer (final, lean)",3,10.0,0.2848,0.9475,0.94
+"SemDrift-HEW Transformer (final, lean)",4,30.0,0.5692,0.9773,0.9667
+SemDrift-HEW hybrid (FINAL MODEL),1,29.0,0.9076,0.9995,1.0
+SemDrift-HEW hybrid (FINAL MODEL),2,30.0,0.5398,0.9764,0.94
+SemDrift-HEW hybrid (FINAL MODEL),3,10.0,0.81,0.9431,0.94
+SemDrift-HEW hybrid (FINAL MODEL),4,30.0,0.8654,0.9812,1.0

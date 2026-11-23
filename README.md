@@ -2,9 +2,19 @@
 
 Code, configuration and result files for the paper
 
-> *SemDrift-HEW: Semantic-Drift-Aware Hybrid Early Warning for Insider Threats with Leakage-Free Evaluation* (under review).
+> Srujana Kodumuri and Ramesh Dadi, *SemDrift-HEW: Semantic-Drift-Aware Hybrid Early Warning for Insider Threats with Leakage-Free Evaluation* (under review).
+>
+> School of Computer Science and Artificial Intelligence, SR University, Warangal, India.
 
 SemDrift-HEW represents each user-week as a cloud of sentence embeddings of the emails, files and newly visited web pages a user produced, measures how far that cloud drifts from the user's own history and from peers (debiased Sinkhorn divergence, Jensen-Shannon topic drift, k-NN novelty), and combines this semantic stream with a normalised behaviour stream in a gated dual-stream Transformer. Its scores are rank-fused with a gradient-boosting model selected on validation users, and alerts are raised at a 1% false-positive budget.
+
+## Quick start
+
+```bash
+git clone https://github.com/RAMESHDADI/Srujana-Insider-threat-detection.git
+cd Srujana-Insider-threat-detection
+pip install -r requirements.txt
+```
 
 ## Repository layout
 

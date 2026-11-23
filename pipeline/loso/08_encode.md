@@ -1,0 +1,2 @@
+## 8. Embed every document (PCDA encoder, plus the frozen encoder for the ablation)
+Kept documents: every sent email and every file, plus **first visits of a new domain** for web pages. Each source is capped per user-day with random priority. Embeddings are projected to 64-d with a PCA fitted on calibration-period documents only, then cached. The cell also reports a held-out *persona gap*: same-user cosine minus different-user cosine after the calibration period, frozen vs PCDA. Use it in the C5 analysis.
