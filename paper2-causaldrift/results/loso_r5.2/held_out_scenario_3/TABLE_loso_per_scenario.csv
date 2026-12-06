@@ -1,0 +1,18 @@
+held_out_scenario,method,det_auroc,det_auprc,pred_auroc,pred_auprc,det_recall_at_1pct_fpr,user_detection_rate,user_false_alarm_rate,mean_lead_days,pct_insiders_flagged_>=1wk_early,det_auprc_daily,pred_auprc_daily,mean_lead_days_daily
+3,Baseline: CNN-LSTM (raw),0.637,0.001,0.207,0.001,0.0,0.0,0.053,,0.0,0.0,0.001,
+3,Baseline: GBDT (raw),0.99,0.038,0.934,0.018,0.4,0.453,0.087,10.715,0.227,0.022,0.02,9.62
+3,Baseline: Isolation Forest (raw),0.976,0.012,0.937,0.023,0.127,0.127,0.023,25.667,0.1,0.004,0.016,25.617
+3,Baseline: LSTM (raw),0.766,0.001,0.298,0.001,0.0,0.0,0.052,,0.0,0.0,0.001,
+3,Baseline: LSTM autoencoder (raw),0.963,0.005,0.913,0.008,0.013,0.053,0.039,28.0,0.053,0.002,0.008,28.0
+3,Baseline: Transformer (raw),0.717,0.002,0.559,0.003,0.013,0.02,0.07,16.333,0.013,0.0,0.003,16.333
+3,CausalDrift-H (FINAL MODEL),0.977,0.023,0.859,0.023,0.487,0.533,0.109,9.689,0.24,0.013,0.021,8.876
+3,CausalDrift-H + label-free drift (open-set),0.996,0.154,0.913,0.009,0.927,0.94,0.088,0.7,0.033,0.115,0.01,0.77
+3,CausalDrift-Net,0.942,0.005,0.752,0.011,0.273,0.32,0.156,16.862,0.24,0.003,0.01,17.447
+3,GBDT (kinematic features),0.975,0.037,0.925,0.13,0.64,0.72,0.133,18.009,0.533,0.031,0.114,17.732
+3,Hybrid baseline: Transformer + GBDT (raw),0.889,0.004,0.787,0.006,0.067,0.073,0.052,6.417,0.013,0.002,0.006,6.5
+3,Hybrid: state only (no kinematics),0.969,0.017,0.794,0.01,0.52,0.527,0.112,2.882,0.08,0.01,0.01,2.677
+3,Isolation Forest (kinematic features),0.987,0.017,0.771,0.003,0.507,0.507,0.083,1.667,0.033,0.006,0.003,0.005
+3,abl: no cross-modal attention,0.866,0.002,0.576,0.002,0.007,0.013,0.178,10.5,0.007,0.001,0.002,9.5
+3,abl: no gating / role reset / dept.,0.934,0.005,0.819,0.013,0.333,0.373,0.144,15.834,0.267,0.002,0.013,15.595
+3,abl: no velocity / acceleration,0.958,0.009,0.767,0.012,0.407,0.44,0.108,12.993,0.24,0.004,0.011,12.56
+3,abl: state only (no kinematics),0.923,0.006,0.586,0.003,0.333,0.333,0.148,2.417,0.033,0.004,0.003,2.095

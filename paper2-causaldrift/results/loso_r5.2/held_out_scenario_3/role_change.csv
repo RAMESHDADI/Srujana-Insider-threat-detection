@@ -1,0 +1,46 @@
+held_out_scenario,seed,fold,method,n_weeks_after,fpr_after_role_change,fpr_other_weeks
+3,0,0,CausalDrift-Net,0,,0.013242345997786795
+3,0,0,abl: no gating / role reset / dept.,0,,0.005533013648100332
+3,0,0,CausalDrift-H (FINAL MODEL),0,,0.008041313168572482
+3,0,1,CausalDrift-Net,0,,0.018262789566258746
+3,0,1,abl: no gating / role reset / dept.,0,,0.01601736461958759
+3,0,1,CausalDrift-H (FINAL MODEL),0,,0.012424684704913739
+3,0,2,CausalDrift-Net,0,,0.017132244248190123
+3,0,2,abl: no gating / role reset / dept.,0,,0.009703217981275821
+3,0,2,CausalDrift-H (FINAL MODEL),0,,0.010120153128908767
+3,0,3,CausalDrift-Net,0,,0.012092313560938393
+3,0,3,abl: no gating / role reset / dept.,0,,0.012473774556551593
+3,0,3,CausalDrift-H (FINAL MODEL),0,,0.01323669654777799
+3,0,4,CausalDrift-Net,0,,0.0053677478300593875
+3,0,4,abl: no gating / role reset / dept.,0,,0.0073473427744784525
+3,0,4,CausalDrift-H (FINAL MODEL),0,,0.007042789706106289
+3,1,0,CausalDrift-Net,0,,0.015038753711487295
+3,1,0,abl: no gating / role reset / dept.,0,,0.012300929317857557
+3,1,0,CausalDrift-H (FINAL MODEL),0,,0.014344657386341726
+3,1,1,CausalDrift-Net,0,,0.021334134615384616
+3,1,1,abl: no gating / role reset / dept.,0,,0.01953125
+3,1,1,CausalDrift-H (FINAL MODEL),0,,0.01573768028846154
+3,1,2,CausalDrift-Net,0,,0.009432898643316171
+3,1,2,abl: no gating / role reset / dept.,0,,0.009169829756849187
+3,1,2,CausalDrift-H (FINAL MODEL),0,,0.009244992295839754
+3,1,3,CausalDrift-Net,0,,0.006077327467283099
+3,1,3,abl: no gating / role reset / dept.,0,,0.0034674322359345288
+3,1,3,CausalDrift-H (FINAL MODEL),0,,0.00686029603668767
+3,1,4,CausalDrift-Net,0,,0.01074503931111943
+3,1,4,abl: no gating / role reset / dept.,0,,0.007188318981654811
+3,1,4,CausalDrift-H (FINAL MODEL),0,,0.005578435043055036
+3,2,0,CausalDrift-Net,0,,0.015249156987635818
+3,2,0,abl: no gating / role reset / dept.,0,,0.01479955039340577
+3,2,0,CausalDrift-H (FINAL MODEL),0,,0.01135256650430873
+3,2,1,CausalDrift-Net,0,,0.012477919344533394
+3,2,1,abl: no gating / role reset / dept.,0,,0.012064494306009697
+3,2,1,CausalDrift-H (FINAL MODEL),0,,0.011012139662494832
+3,2,2,CausalDrift-Net,0,,0.008993283497135051
+3,2,2,abl: no gating / role reset / dept.,0,,0.004895078359200091
+3,2,2,CausalDrift-H (FINAL MODEL),0,,0.006602663833339658
+3,2,3,CausalDrift-Net,0,,0.018189984280260498
+3,2,3,abl: no gating / role reset / dept.,0,,0.017853132719514934
+3,2,3,CausalDrift-H (FINAL MODEL),0,,0.016543154427726626
+3,2,4,CausalDrift-Net,0,,0.008659652854267157
+3,2,4,abl: no gating / role reset / dept.,0,,0.013825059819970375
+3,2,4,CausalDrift-H (FINAL MODEL),0,,0.008811576588552547

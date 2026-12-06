@@ -1,0 +1,11 @@
+window,explainer,trigger_acc,kendall_tau,edge_f1,involved_jaccard,n_insider_windows
+at-alert,Attention,0.738,0.741,0.193,0.385,336
+at-alert,CMAN,0.432,-0.643,0.003,0.321,336
+at-alert,GC,0.533,-0.363,0.054,0.348,336
+at-alert,Prior,1.0,0.968,0.317,0.756,336
+at-alert,TP,0.429,-0.643,0.003,0.321,336
+retrospective,Attention,0.614,0.702,0.202,0.426,350
+retrospective,CMAN,0.637,0.145,0.118,0.598,350
+retrospective,GC,0.371,-0.128,0.106,0.432,350
+retrospective,Prior,1.0,0.969,0.318,0.757,350
+retrospective,TP,0.603,0.145,0.151,0.598,350

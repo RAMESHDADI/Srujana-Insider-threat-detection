@@ -1,0 +1,17 @@
+window,explainer,trigger_acc,involved_jaccard,n_insider_windows
+at-alert,Attention,1.0,0.392,77
+at-alert,CMAN,0.688,0.382,77
+at-alert,CMAN-feat,1.0,0.751,77
+at-alert,GC,1.0,0.369,77
+at-alert,GC-feat,1.0,0.335,77
+at-alert,Prior,1.0,1.0,77
+at-alert,TP,0.688,0.382,77
+at-alert,TP-feat,1.0,0.751,77
+retrospective,Attention,1.0,0.377,150
+retrospective,CMAN,1.0,0.58,150
+retrospective,CMAN-feat,1.0,0.86,150
+retrospective,GC,1.0,0.528,150
+retrospective,GC-feat,1.0,0.548,150
+retrospective,Prior,1.0,1.0,150
+retrospective,TP,1.0,0.58,150
+retrospective,TP-feat,1.0,0.86,150

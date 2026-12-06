@@ -1,0 +1,17 @@
+window,explainer,scenario,trigger_acc,involved_jaccard
+at-alert,Attention,3,1.0,0.392
+at-alert,CMAN,3,0.688,0.382
+at-alert,CMAN-feat,3,1.0,0.751
+at-alert,GC,3,1.0,0.369
+at-alert,GC-feat,3,1.0,0.335
+at-alert,Prior,3,1.0,1.0
+at-alert,TP,3,0.688,0.382
+at-alert,TP-feat,3,1.0,0.751
+retrospective,Attention,3,1.0,0.377
+retrospective,CMAN,3,1.0,0.58
+retrospective,CMAN-feat,3,1.0,0.86
+retrospective,GC,3,1.0,0.528
+retrospective,GC-feat,3,1.0,0.548
+retrospective,Prior,3,1.0,1.0
+retrospective,TP,3,1.0,0.58
+retrospective,TP-feat,3,1.0,0.86

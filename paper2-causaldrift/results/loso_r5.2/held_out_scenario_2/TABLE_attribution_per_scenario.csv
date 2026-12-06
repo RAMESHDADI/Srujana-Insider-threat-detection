@@ -1,0 +1,17 @@
+window,explainer,scenario,trigger_acc,kendall_tau,edge_f1,involved_jaccard
+at-alert,Attention,2,0.037,-0.353,0.12,0.195
+at-alert,CMAN,2,0.187,-0.275,0.096,0.363
+at-alert,CMAN-feat,2,0.112,-0.04,0.116,0.563
+at-alert,GC,2,0.09,0.158,0.108,0.388
+at-alert,GC-feat,2,0.119,0.045,0.121,0.382
+at-alert,Prior,2,0.0,-0.418,0.092,0.575
+at-alert,TP,2,0.06,-0.275,0.056,0.363
+at-alert,TP-feat,2,0.127,-0.04,0.161,0.563
+retrospective,Attention,2,0.044,-0.357,0.108,0.143
+retrospective,CMAN,2,0.1,-0.048,0.082,0.472
+retrospective,CMAN-feat,2,0.167,0.069,0.156,0.623
+retrospective,GC,2,0.1,-0.222,0.065,0.428
+retrospective,GC-feat,2,0.084,0.073,0.128,0.526
+retrospective,Prior,2,0.0,-0.378,0.104,0.587
+retrospective,TP,2,0.133,-0.048,0.076,0.472
+retrospective,TP-feat,2,0.249,0.069,0.142,0.623

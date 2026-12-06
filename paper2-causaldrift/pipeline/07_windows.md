@@ -1,0 +1,2 @@
+## 7. Daily windows and evaluation (Paper 1 metrics, unchanged)
+Every valid user-day is the end of one 56-day window. Daily scores are turned into weekly scores by taking the maximum over the days of each user-week, and then evaluated with **exactly Paper 1's weekly windows, threshold rule (1 % FPR on benign validation users) and metrics**. Day-level AUC-PR and day-level lead time are reported as well.

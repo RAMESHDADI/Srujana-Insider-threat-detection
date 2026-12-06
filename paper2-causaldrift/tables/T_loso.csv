@@ -1,0 +1,11 @@
+,det_auprc,det_auprc,det_auprc,det_auprc,user_detection_rate,user_detection_rate,user_detection_rate,user_detection_rate
+held_out_scenario,1,2,3,4,1,2,3,4
+method,,,,,,,,
+Baseline: CNN-LSTM (raw),0.054,0.01,0.001,0.013,0.285,0.049,0.0,0.024
+Baseline: GBDT (raw),0.054,0.013,0.038,0.02,0.308,0.098,0.453,0.069
+Baseline: LSTM autoencoder (raw),0.111,0.023,0.005,0.018,0.487,0.093,0.053,0.0
+CausalDrift-H (FINAL MODEL),0.071,0.04,0.023,0.036,0.414,0.298,0.533,0.069
+CausalDrift-H + label-free drift (open-set),0.408,0.045,0.154,0.051,0.945,0.242,0.94,0.193
+GBDT (kinematic features),0.173,0.061,0.037,0.051,0.687,0.309,0.72,0.082
+Hybrid baseline: Transformer + GBDT (raw),0.025,0.015,0.004,0.016,0.161,0.096,0.073,0.056
+Paper 1: SemDrift-HEW,0.217,0.018,0.548,0.104,0.841,0.071,0.867,0.28

@@ -1,0 +1,2 @@
+## 11. Results, statistics and figures
+Summary tables (mean ± s.d. over runs), paired Wilcoxon signed-rank tests of the final model against every other method, the run-by-run comparison with **Paper 1's SemDrift-HEW** (downloaded from the public repository; same users in every fold), 95 % bootstrap intervals, attribution accuracy against the answer key, coordinated-vs-coincidental AUCs, faithfulness, drift-signature matching and false alarms after role changes. To merge runs from two machines, attach both output folders and set `MERGE_DIRS` to their paths.
